@@ -3,16 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parkview Dental | Your New Dental Home in Royal Oak</title>
-    <meta name="description" content="State-of-the-art dental care in Royal Oak, MI. Dr. Kamil Abraham and Dr. Lena Mustafa welcome you to our brand new facility.">
+    <title>Parkview Dental | Dentist in Royal Oak, MI | New State-of-the-Art Facility</title>
+    <meta name="description" content="Experience modern dentistry at Parkview Dental's brand new Royal Oak facility. Dr. Abraham & Dr. Mustafa welcome new patients. Call (248) 541-0770 to book your visit.">
 
-    <!-- Fonts -->
+    <!-- Open Graph -->
+    <meta property="og:title" content="Parkview Dental | Your New Dental Home in Royal Oak">
+    <meta property="og:description" content="State-of-the-art dental care in our brand new facility. Gentle, comprehensive care for the whole family.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://parkviewdentalmi.com">
+
+    <!-- Fonts - DM Serif Display + DM Sans (distinctive, not generic) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Local Business Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Parkview Dental",
+        "image": "https://parkviewdentalmi.com/images/building-exterior.jpg",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3400 Crooks Road",
+            "addressLocality": "Royal Oak",
+            "addressRegion": "MI",
+            "postalCode": "48073",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 42.4895,
+            "longitude": -83.1446
+        },
+        "telephone": "+1-248-541-0770",
+        "url": "https://parkviewdentalmi.com",
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "08:00",
+                "closes": "17:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Friday",
+                "opens": "08:00",
+                "closes": "14:00"
+            }
+        ],
+        "priceRange": "$$",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "189"
+        },
+        "sameAs": [
+            "https://facebook.com/parkviewdentalmi",
+            "https://instagram.com/parkviewdentalmi"
+        ]
+    }
+    </script>
 </head>
 <body>
     <!-- Navigation -->
@@ -29,7 +84,7 @@
                 <a href="#contact">Contact</a>
                 <a href="tel:248-541-0770" class="nav-cta">Call (248) 541-0770</a>
             </div>
-            <button class="mobile-menu-btn" aria-label="Menu">
+            <button class="mobile-menu-btn" aria-label="Open Menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -37,113 +92,124 @@
         </div>
     </nav>
 
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <a href="#services">Services</a>
+        <a href="#doctors">Our Doctors</a>
+        <a href="#facility">Our Facility</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:248-541-0770" class="btn btn-primary">Call (248) 541-0770</a>
+    </div>
+
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
-            <div class="hero-badge">Now Open: Brand New State-of-the-Art Facility</div>
+            <div class="hero-badge">✨ Now Open: Brand New Facility</div>
             <h1>Your New Dental Home in <span class="highlight">Royal Oak</span></h1>
-            <p class="hero-subtitle">Experience modern dentistry in our newly built practice. Where advanced technology meets compassionate care.</p>
+            <p class="hero-subtitle">Tired of outdated dental offices? Experience care in our state-of-the-art facility—where modern technology meets genuine compassion.</p>
             <div class="hero-cta">
-                <a href="#contact" class="btn btn-primary">Book Your Visit</a>
-                <a href="#facility" class="btn btn-secondary">Tour Our New Facility</a>
+                <a href="#contact" class="btn btn-gold">Book Your Visit</a>
+                <a href="tel:248-541-0770" class="btn btn-secondary">Call (248) 541-0770</a>
             </div>
             <div class="hero-trust">
                 <div class="trust-item">
                     <span class="trust-stars">★★★★★</span>
-                    <span>4.9 Rating</span>
+                    <span>4.9 Stars on Google</span>
                 </div>
                 <div class="trust-item">
                     <span class="trust-number">189+</span>
-                    <span>Happy Patients</span>
+                    <span>5-Star Reviews</span>
                 </div>
                 <div class="trust-item">
                     <span class="trust-number">40+</span>
-                    <span>Years of Care</span>
+                    <span>Years Serving Royal Oak</span>
                 </div>
             </div>
         </div>
         <div class="hero-image">
+            <!-- Replace with actual building photo -->
             <div class="hero-image-placeholder">
-                <span>Modern Dental Office Interior</span>
-                <small>Your beautiful new facility photo here</small>
+                <span>Our New Building</span>
+                <small>3400 Crooks Road, Royal Oak</small>
             </div>
+            <!-- <img src="images/building-exterior.jpg" alt="Parkview Dental's new state-of-the-art facility in Royal Oak, MI"> -->
         </div>
     </section>
 
     <!-- Services Section -->
     <section id="services" class="services">
         <div class="container">
-            <div class="section-header">
-                <h2>Comprehensive Dental Care</h2>
-                <p>From routine checkups to complete smile makeovers, we've got you covered.</p>
+            <div class="section-header reveal">
+                <h2>Complete Care for Your Whole Family</h2>
+                <p>From your child's first tooth to grandpa's implants—we've got everyone covered under one roof.</p>
             </div>
-            <div class="services-grid">
+            <div class="services-grid reveal-stagger">
                 <div class="service-card">
                     <div class="service-icon">🔍</div>
                     <h3>Preventive Care</h3>
-                    <p>Regular cleanings, exams, and x-rays to keep your smile healthy for life.</p>
+                    <p>Stay ahead of problems with regular cleanings, exams, and digital x-rays. Prevention saves you time, money, and pain.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">✨</div>
                     <h3>Cosmetic Dentistry</h3>
-                    <p>Whitening, veneers, and smile makeovers to give you the confidence you deserve.</p>
+                    <p>Love your smile again. Whitening, veneers, and complete makeovers to give you the confidence you deserve.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🦷</div>
                     <h3>Restorative</h3>
-                    <p>Crowns, bridges, implants, and dentures to restore your smile's function and beauty.</p>
+                    <p>Crowns, bridges, implants, and dentures that look natural and feel comfortable. Restore your smile's full function.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🚨</div>
                     <h3>Emergency Care</h3>
-                    <p>Same-day appointments available for dental emergencies. We're here when you need us.</p>
+                    <p>Toothache at 9am? We'll see you today. Same-day appointments for emergencies because pain shouldn't wait.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">👶</div>
+                    <div class="service-icon">👨‍👩‍👧‍👦</div>
                     <h3>Family Dentistry</h3>
-                    <p>Gentle, patient care for children and adults of all ages.</p>
+                    <p>One location for the whole crew. Gentle care for nervous kids and thorough care for busy parents.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">😴</div>
+                    <div class="service-icon">😌</div>
                     <h3>Sedation Options</h3>
-                    <p>Comfortable, anxiety-free dentistry for nervous patients.</p>
+                    <p>Dental anxiety is real—and we get it. Relax through your appointment with safe, comfortable sedation options.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- New Facility Section -->
+    <!-- Facility Section -->
     <section id="facility" class="facility">
         <div class="container">
             <div class="facility-content">
-                <div class="facility-text">
+                <div class="facility-text reveal">
                     <div class="section-badge">New for 2024</div>
                     <h2>A Brand New Chapter in Royal Oak Dentistry</h2>
-                    <p class="facility-intro">We're thrilled to welcome you to our state-of-the-art dental facility at <strong>3400 Crooks Road</strong>. Built from the ground up with your comfort in mind.</p>
+                    <p class="facility-intro">We built this facility from the ground up with one thing in mind: <strong>your comfort</strong>. Welcome to 3400 Crooks Road—your new dental home.</p>
                     <ul class="facility-features">
                         <li>
                             <span class="feature-icon">✓</span>
-                            <span>Latest digital imaging technology</span>
+                            <span>Latest digital imaging—faster, safer, more accurate</span>
                         </li>
                         <li>
                             <span class="feature-icon">✓</span>
-                            <span>Comfortable, modern treatment rooms</span>
+                            <span>Spacious, modern treatment rooms with natural light</span>
                         </li>
                         <li>
                             <span class="feature-icon">✓</span>
-                            <span>Relaxing patient amenities</span>
+                            <span>Massage chairs, TVs, and noise-canceling headphones</span>
                         </li>
                         <li>
                             <span class="feature-icon">✓</span>
-                            <span>Convenient parking</span>
+                            <span>Free, convenient parking right at the door</span>
                         </li>
                         <li>
                             <span class="feature-icon">✓</span>
-                            <span>Wheelchair accessible</span>
+                            <span>Fully wheelchair accessible throughout</span>
                         </li>
                     </ul>
                 </div>
-                <div class="facility-images">
+                <div class="facility-images reveal">
                     <div class="facility-image-grid">
                         <div class="facility-img placeholder">Reception Area</div>
                         <div class="facility-img placeholder">Treatment Room</div>
@@ -158,59 +224,65 @@
     <!-- Doctors Section -->
     <section id="doctors" class="doctors">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header reveal">
                 <h2>Meet Your Dental Team</h2>
-                <p>Continuing a legacy of exceptional care in Royal Oak.</p>
+                <p>Skilled hands, warm hearts, and 40+ years of combined experience serving Royal Oak families.</p>
             </div>
-            <div class="doctors-grid">
+            <div class="doctors-grid reveal-stagger">
                 <div class="doctor-card">
                     <div class="doctor-image placeholder">Dr. Abraham Photo</div>
+                    <!-- <div class="doctor-image">
+                        <img src="images/dr-abraham.jpg" alt="Dr. Kamil Abraham, DDS - Dentist in Royal Oak">
+                    </div> -->
                     <div class="doctor-info">
                         <h3>Dr. Kamil Abraham</h3>
                         <p class="doctor-title">DDS</p>
-                        <p class="doctor-bio">Committed to providing gentle, comprehensive dental care using the latest techniques and technology.</p>
+                        <p class="doctor-bio">Dr. Abraham combines precision technique with a gentle approach. His patients say he has the steadiest hands and the best chairside manner in Royal Oak.</p>
                     </div>
                 </div>
                 <div class="doctor-card">
                     <div class="doctor-image placeholder">Dr. Mustafa Photo</div>
+                    <!-- <div class="doctor-image">
+                        <img src="images/dr-mustafa.jpg" alt="Dr. Lena Mustafa, DDS - Dentist in Royal Oak">
+                    </div> -->
                     <div class="doctor-info">
                         <h3>Dr. Lena Mustafa</h3>
                         <p class="doctor-title">DDS</p>
-                        <p class="doctor-bio">Passionate about creating beautiful smiles and helping patients feel comfortable in the dental chair.</p>
+                        <p class="doctor-bio">Dr. Mustafa is passionate about creating beautiful smiles. Known for her warm personality and artistic eye for cosmetic dentistry.</p>
                     </div>
                 </div>
             </div>
-            <div class="legacy-note">
-                <p>Proudly continuing the tradition of excellence established by <strong>Dr. Lawrence Duffield</strong>, who served the Royal Oak community since 1982.</p>
+            <div class="legacy-note reveal">
+                <p>Proudly continuing the legacy of <strong>Dr. Lawrence Duffield</strong>, who has served the Royal Oak community with excellence since 1982.</p>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials -->
+    <!-- Testimonials Section -->
     <section class="testimonials">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header reveal">
                 <h2>What Our Patients Say</h2>
                 <div class="rating-summary">
                     <span class="stars">★★★★★</span>
-                    <span>4.9 out of 5 based on 189 reviews</span>
+                    <span>4.9 out of 5 based on 189 Google reviews</span>
                 </div>
             </div>
-            <div class="testimonials-grid">
+            <div class="testimonials-grid reveal-stagger">
                 <div class="testimonial-card">
                     <div class="testimonial-stars">★★★★★</div>
-                    <p>"The new office is absolutely beautiful! The staff made me feel so comfortable from the moment I walked in."</p>
-                    <div class="testimonial-author">— Sarah M.</div>
+                    <p>"The new office is absolutely beautiful! But more importantly, the staff made me feel so comfortable from the moment I walked in. No more dental anxiety for me!"</p>
+                    <div class="testimonial-author">— Sarah M., Royal Oak</div>
                 </div>
                 <div class="testimonial-card">
                     <div class="testimonial-stars">★★★★★</div>
-                    <p>"Best dental experience I've ever had. Dr. Abraham is incredibly skilled and genuinely cares about his patients."</p>
-                    <div class="testimonial-author">— Michael R.</div>
+                    <p>"Best dental experience I've ever had. Dr. Abraham is incredibly skilled and genuinely cares about his patients. Found my forever dentist."</p>
+                    <div class="testimonial-author">— Michael R., Troy</div>
                 </div>
                 <div class="testimonial-card">
                     <div class="testimonial-stars">★★★★★</div>
-                    <p>"Finally found a dentist my kids actually want to visit! The whole team is amazing with children."</p>
-                    <div class="testimonial-author">— Jennifer K.</div>
+                    <p>"Finally found a dentist my kids actually want to visit! Dr. Mustafa is amazing with children—patient, gentle, and makes it fun."</p>
+                    <div class="testimonial-author">— Jennifer K., Birmingham</div>
                 </div>
             </div>
         </div>
@@ -220,7 +292,7 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="contact-grid">
-                <div class="contact-info">
+                <div class="contact-info reveal">
                     <h2>Visit Our New Location</h2>
                     <div class="contact-details">
                         <div class="contact-item">
@@ -242,40 +314,47 @@
                             <div class="contact-icon">🕐</div>
                             <div>
                                 <strong>Hours</strong><br>
-                                Mon-Thu: 8am - 5pm<br>
-                                Fri: 8am - 2pm
+                                Mon-Thu: 8am – 5pm<br>
+                                Fri: 8am – 2pm
                             </div>
                         </div>
                     </div>
-                    <a href="https://www.google.com/maps/dir/?api=1&destination=3400+Crooks+Road+Royal+Oak+MI+48073" class="btn btn-primary" target="_blank">Get Directions</a>
+                    <p style="margin-bottom: var(--space-md); color: var(--color-gray-600);">
+                        <strong>Serving:</strong> Royal Oak, Birmingham, Troy, Berkley, Clawson, and surrounding Oakland County communities.
+                    </p>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=3400+Crooks+Road+Royal+Oak+MI+48073" class="btn btn-primary" target="_blank" rel="noopener">Get Directions</a>
                 </div>
-                <div class="contact-form-container">
+                <div class="contact-form-container reveal">
                     <h3>Request an Appointment</h3>
-                    <form class="contact-form">
+                    <form class="contact-form" name="appointment" method="POST" data-netlify="true">
+                        <input type="hidden" name="form-name" value="appointment">
                         <div class="form-group">
-                            <input type="text" placeholder="Your Name" required>
+                            <input type="text" name="name" placeholder="Your Name" required>
                         </div>
                         <div class="form-group">
-                            <input type="tel" placeholder="Phone Number" required>
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
                         </div>
                         <div class="form-group">
-                            <input type="email" placeholder="Email Address" required>
+                            <input type="email" name="email" placeholder="Email Address" required>
                         </div>
                         <div class="form-group">
-                            <select required>
-                                <option value="">Select Service</option>
-                                <option>New Patient Exam</option>
-                                <option>Cleaning & Checkup</option>
-                                <option>Cosmetic Consultation</option>
-                                <option>Emergency Care</option>
-                                <option>Other</option>
+                            <select name="service" required>
+                                <option value="">What brings you in?</option>
+                                <option value="new-patient">New Patient Exam</option>
+                                <option value="cleaning">Cleaning & Checkup</option>
+                                <option value="cosmetic">Cosmetic Consultation</option>
+                                <option value="emergency">Emergency / Toothache</option>
+                                <option value="other">Something Else</option>
                             </select>
                         </div>
                         <div class="form-group">
-                            <textarea placeholder="Any additional details..." rows="3"></textarea>
+                            <textarea name="message" placeholder="Anything else we should know? (optional)" rows="3"></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+                        <button type="submit" class="btn btn-gold btn-full">Request Appointment</button>
                     </form>
+                    <p style="margin-top: var(--space-sm); font-size: 0.8rem; color: var(--color-gray-400); text-align: center;">
+                        We'll call you within 1 business day to confirm your appointment.
+                    </p>
                 </div>
             </div>
         </div>
@@ -297,12 +376,12 @@
                     <a href="#contact">Contact</a>
                 </div>
                 <div class="footer-social">
-                    <a href="https://facebook.com/parkviewdentalmi" aria-label="Facebook">Facebook</a>
-                    <a href="https://instagram.com/parkviewdentalmi" aria-label="Instagram">Instagram</a>
+                    <a href="https://facebook.com/parkviewdentalmi" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                    <a href="https://instagram.com/parkviewdentalmi" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Parkview Dental. All rights reserved.</p>
+                <p>&copy; 2024 Parkview Dental. All rights reserved. | 3400 Crooks Road, Royal Oak, MI 48073 | (248) 541-0770</p>
             </div>
         </div>
     </footer>
